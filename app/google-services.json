@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "539689073431",
+    "project_id": "notepad-app-56448",
+    "storage_bucket": "notepad-app-56448.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:539689073431:android:0cb5bad46e41e3b6ca1552",
+        "android_client_info": {
+          "package_name": "com.uza.notepad.notes.todolist.checklist.pinnotes"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCai51F_9ezVThGsrMwEqbFoDtqDsUxarI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
